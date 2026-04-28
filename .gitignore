@@ -7,7 +7,6 @@
 
 # Editor
 .idea
-.vscode
 *.swp
 
 # Agents
@@ -18,3 +17,5 @@ GEMINI.md
 skills-lock.json
 issue.md
 contracts/vault/test_snapshots
+config.bat
+node_modules
